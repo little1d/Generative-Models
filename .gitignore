@@ -1,4 +1,9 @@
 .env
+.conda/
+*.egg-info/
+__pycache__/
+artifacts/
+samples/
 swanlog
 data
 playground

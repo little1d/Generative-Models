@@ -1,7 +1,10 @@
-swanlab 
+swanlab[dashboard]
 python-dotenv 
 torch 
 torchvision 
 matplotlib
+networkx>=3.4.2
+scikit-learn>=1.6.1
+ipykernel
 black
 notebook
