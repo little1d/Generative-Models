@@ -22,5 +22,5 @@ local mode. Run `swanlab watch swanlog` to open the local dashboard.
 ## Notebooks
 
 - `code/Variational_Autoencoders.ipynb`: VAE on FashionMNIST
-- `code/Diffusion_DDPM.ipynb`: noise-prediction DDPM with a cosine schedule
-- `code/Flow_Matching.ipynb`: conditional flow matching with Heun integration
+- `code/Diffusion_DDPM.ipynb`: noise-prediction DDPM
+- `code/Flow_Matching.ipynb`: conditional flow matching
